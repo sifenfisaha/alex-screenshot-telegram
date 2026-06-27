@@ -1,0 +1,7 @@
+[Unit]
+Description=Send a full-screen screenshot to Telegram
+After=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/Documents/code_repo/ss/send-screenshot.sh

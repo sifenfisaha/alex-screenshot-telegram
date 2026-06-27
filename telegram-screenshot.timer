@@ -1,0 +1,12 @@
+[Unit]
+Description=Periodically send a screenshot to Telegram
+
+[Timer]
+# First run 1 min after login, then every 10 minutes.
+# Change OnUnitActiveSec to set your interval (e.g. 5min, 30min, 1h).
+OnStartupSec=1min
+OnUnitActiveSec=10min
+AccuracySec=10s
+
+[Install]
+WantedBy=timers.target

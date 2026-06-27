@@ -1,0 +1,7 @@
+# Secrets — never commit your real bot token / chat id
+config.env
+
+# Screenshots / temp
+*.png
+vscode-shot-*
+/tmp/
